@@ -85,4 +85,4 @@ A Power BI dashboard built to analyze enrollment trends, student retention, and 
 
 Built as part of a Business Intelligence portfolio to demonstrate end-to-end BI development skills including data ingestion, transformation, modeling, DAX, and dashboard design.
 
-*Developed by [Your Name] — [Your LinkedIn URL]*
+*Developed by Vy Mai*
